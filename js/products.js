@@ -1,0 +1,68 @@
+// Edit products here. Keep IDs unique and stable so shared product URLs keep working.
+// Prices are numbers in INR. Image paths are relative to the site root.
+// Put the primary image first. Add real product photos in assets/images/products/.
+// For each real product, replace the sample information, set sample to false, and
+// provide its exact HTTPS Flipkart product page in flipkartUrl. Leave it empty until verified.
+// If you use a referral link, set affiliate to true to display the disclosure.
+window.driveTrailProducts = [
+  {
+    id: 'microfiber-towel-set',
+    title: 'Microfiber Finishing Towels',
+    category: 'exterior',
+    price: 599,
+    sample: true,
+    featured: true,
+    shortDescription: 'Soft, plush towels for buffing exterior finishes.',
+    description: 'Use the plush side for final buffing after applying a suitable wax or quick detailer. Keep a separate towel for paint and wheels.',
+    features: ['Plush microfiber pile', 'Soft edging', 'Machine-washable'],
+    specs: { 'Pack size': '3 towels', Dimensions: '40 × 40 cm each', Material: 'Microfiber', Compatibility: 'Paint, glass and glossy trim. Follow surface care guidance.' },
+    images: [{ path: 'assets/images/products/microfiber.webp', alt: 'Stack of graphite microfiber towels' }, { path: 'assets/images/products/microfiber-closeup.webp', alt: 'Detail crop of the microfiber sample photo' }],
+    flipkartUrl: '',
+    affiliate: false,
+  },
+  {
+    id: 'cabin-brush-set',
+    title: 'Cabin Detail Brush Set',
+    category: 'interior',
+    price: 799,
+    sample: true,
+    featured: true,
+    shortDescription: 'A brush set for vents, seams and hard-to-reach trim.',
+    description: 'Use the smaller brush around vents and controls, and the wider brush on open surfaces. Start with a light touch on glossy trim.',
+    features: ['Multiple brush sizes', 'Soft synthetic bristles', 'Suitable for dry dusting'],
+    specs: { 'Pack size': '3 brushes', Bristles: 'Synthetic', Compatibility: 'Air vents, interior seams and trim. Spot-test delicate finishes.' },
+    images: [{ path: 'assets/images/products/interior.webp', alt: 'Detail brush on a dark stitched car interior' }, { path: 'assets/images/products/interior-closeup.webp', alt: 'Detail crop of the interior sample photo' }],
+    flipkartUrl: '',
+    affiliate: false,
+  },
+  {
+    id: 'weekend-detailing-kit',
+    title: 'Weekend Detailing Kit',
+    category: 'detailing-kits',
+    price: 1299,
+    sample: true,
+    featured: true,
+    shortDescription: 'A starter set for quick touch-ups between washes.',
+    description: 'Pair the spray applicator with a clean cloth for touch-ups, and use the brush around trim seams. Follow the directions for the product you put in the applicator.',
+    features: ['Reusable spray applicator', 'Microfiber towel', 'Trim detailing brush'],
+    specs: { 'Kit contents': 'Spray applicator, towel and brush', 'Applicator capacity': '500 ml', Compatibility: 'General car care. Surface fit depends on the cleaning solution used.' },
+    images: [{ path: 'assets/images/products/detailing.webp', alt: 'Detailing spray applicator, microfiber and brush on a workbench' }, { path: 'assets/images/products/detailing-closeup.webp', alt: 'Detail crop of the detailing sample photo' }],
+    flipkartUrl: '',
+    affiliate: false,
+  },
+  {
+    id: 'digital-tyre-inflator',
+    title: 'Digital Tyre Inflator',
+    category: 'lighting-tech',
+    price: 2499,
+    sample: true,
+    featured: false,
+    shortDescription: 'A compact 12 V inflator with a digital pressure display.',
+    description: 'Check your vehicle’s recommended cold tyre pressure before use. Follow the inflator’s duty-cycle instructions and confirm the car’s power socket is compatible.',
+    features: ['Digital pressure display', 'Compact housing', '12 V accessory socket connection'],
+    specs: { Power: '12 V DC', Display: 'Digital', Compatibility: 'Passenger cars with a compatible 12 V accessory socket and Schrader tyre valves.' },
+    images: [{ path: 'assets/images/products/inflator.webp', alt: 'Compact digital tyre inflator with a coiled hose' }, { path: 'assets/images/products/inflator-closeup.webp', alt: 'Detail crop of the inflator sample photo' }],
+    flipkartUrl: '',
+    affiliate: false,
+  },
+];

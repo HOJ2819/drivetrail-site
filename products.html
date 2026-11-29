@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse Drive Trail exterior, interior, detailing and automotive technology products.">
+  <meta name="theme-color" content="#101113">
+  <title>Products | Drive Trail</title>
+  <link rel="stylesheet" href="css/site.css">
+  <script defer src="js/site.js"></script>
+  <script defer src="js/products.js"></script>
+  <script defer src="js/catalog.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Drive Trail home"><i aria-hidden="true"></i><span>DRIVE<span class="brand-space">TRAIL</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
+      <nav id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="products.html" aria-current="page">Products</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a></nav>
+    </div>
+  </header>
+  <main id="main">
+
+    <section class="page-intro wrap">
+      <h1>Products</h1><p>Browse car accessories and detailing essentials by category.</p>
+    </section>
+    <section class="wrap section catalog-section" aria-label="Product catalog">
+      <div class="filters panel">
+        <label>Search <input id="product-search" type="search" placeholder="Search by product or feature"></label>
+        <label>Sort by <select id="product-sort"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="name">Name: A–Z</option></select></label>
+      </div>
+      <div class="chips" id="category-filters" role="group" aria-label="Filter by category"></div>
+      <p class="results-status" id="result-count" role="status"></p>
+      <div class="product-grid" id="product-grid"></div>
+      <noscript><p>Enable JavaScript to search and filter the catalog.</p></noscript>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="index.html" aria-label="Drive Trail home"><i aria-hidden="true"></i><span>DRIVE<span class="brand-space">TRAIL</span></span></a>
+      <nav aria-label="Footer">
+        <a href="products.html">Products</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a><a href="policies.html">Privacy &amp; terms</a>
+      </nav>
+      <small>© Drive Trail</small>
+    </div>
+  </footer>
+</body>
+</html>
