@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DriveTrail is an independent seller on Flipkart. Find product, order, and return information through Flipkart.">
+  <meta name="theme-color" content="#102726">
+  <title>DriveTrail | Flipkart Seller</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #102726;
+      --muted: #4f6561;
+      --paper: #f5f3ed;
+      --line: #d3d9d1;
+      --lime: #d2ef9e;
+      --width: 72rem;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.6 system-ui, sans-serif; }
+    a { color: inherit; text-underline-offset: .26em; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+    .wrap { width: min(var(--width), calc(100% - 3rem)); margin-inline: auto; }
+    header .wrap, footer .wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem 1.5rem; padding-block: 1.35rem; }
+    .brand { font-weight: 800; letter-spacing: -.045em; font-size: 1.35rem; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-size: .91rem; font-weight: 650; }
+    nav a:not(:hover) { text-decoration: none; }
+    .hero { color: var(--paper); background: var(--ink); overflow: hidden; }
+    .hero .wrap { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; position: relative; min-height: 30rem; }
+    .hero-copy { z-index: 1; padding-block: 4.5rem; }
+    .eyebrow { color: var(--lime); font-size: .79rem; font-weight: 750; text-transform: uppercase; letter-spacing: .15em; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: clamp(3.5rem, 8.5vw, 8rem); line-height: .98; letter-spacing: -.08em; margin: .55rem 0 1.25rem; }
+    .hero p { max-width: 30ch; color: #d8e4d7; font-size: clamp(1rem, 2vw, 1.24rem); }
+    .trail { position: relative; height: 100%; min-height: 18rem; overflow: hidden; }
+    .trail::before { content: ""; position: absolute; inset: 1.5rem -2rem; background: radial-gradient(circle, #8cb2a3 1px, transparent 1.5px) 0 0 / 19px 19px; opacity: .28; mask-image: radial-gradient(ellipse, black 8%, transparent 72%); }
+    .trail::after { content: ""; position: absolute; width: 85%; aspect-ratio: 1.2; left: 9%; top: 11%; transform: rotate(-33deg); border: 2px solid #a1c796; border-radius: 49% 31% 45% 32%; box-shadow: 0 0 0 20px var(--ink), 0 0 0 21px #597f71, 0 0 0 43px var(--ink), 0 0 0 44px #355b53, inset 0 0 0 20px var(--ink), inset 0 0 0 21px #597f71, inset 0 0 0 43px var(--ink), inset 0 0 0 44px #355b53; }
+    .marker { position: absolute; z-index: 1; top: 30%; right: 14%; width: .9rem; aspect-ratio: 1; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 .5rem #d2ef9e26; }
+    .info { display: grid; grid-template-columns: 1fr 1.4fr; gap: 2rem 4rem; padding-block: 4rem; }
+    h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.055em; line-height: 1.1; }
+    h3 { font-size: 1.13rem; }
+    .info p, footer p { color: var(--muted); }
+    .links { display: grid; gap: 1.5rem; }
+    .links article { border-top: 1px solid var(--line); padding-top: 1rem; }
+    .links a { display: inline-block; margin-top: .65rem; font-weight: 700; }
+    footer { border-top: 1px solid var(--line); font-size: .86rem; }
+    @media (max-width: 720px) {
+      .wrap { width: calc(100% - 2rem); }
+      .hero .wrap { grid-template-columns: 1fr; min-height: auto; }
+      .hero-copy { padding-top: 3.4rem; padding-bottom: 1rem; }
+      .trail { min-height: 13rem; margin-inline: -1rem; }
+      .trail::after { width: min(63%, 17rem); left: 27%; top: 4%; }
+      .marker { right: 22%; top: 24%; }
+      .info { grid-template-columns: 1fr; padding-block: 2.7rem; gap: 1.25rem; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#top">DriveTrail</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#support">Order support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="about" aria-labelledby="brand-title">
+      <div class="wrap">
+        <div class="hero-copy">
+          <div class="eyebrow">Independent Flipkart seller</div>
+          <h1 id="brand-title">DriveTrail</h1>
+          <p>Find product details on Flipkart and manage your purchases through your Flipkart account.</p>
+        </div>
+        <div class="trail" aria-hidden="true"><span class="marker"></span></div>
+      </div>
+    </section>
+    <section class="info wrap" id="support" aria-labelledby="support-title">
+      <h2 id="support-title">Order support</h2>
+      <div class="links">
+        <article>
+          <h3>Track an order or start a return</h3>
+          <p>Sign in to Flipkart and select your DriveTrail order to see tracking and available return options.</p>
+          <a href="https://www.flipkart.com/account/orders">Your Flipkart orders <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <h3>Get help with a purchase</h3>
+          <p>Use the Flipkart Help Centre for delivery, returns, or refund questions.</p>
+          <a href="https://www.flipkart.com/helpcentre">Flipkart Help Centre <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>DriveTrail</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
